@@ -1,0 +1,16 @@
+@define-color afri_bg #071124;
+@define-color afri_surface #0E1D38;
+@define-color afri_accent #00E5FF;
+@define-color afri_violet #7C5CFF;
+@define-color afri_fg #EAF6FF;
+
+window, .background {
+  background-color: @afri_bg;
+  color: @afri_fg;
+}
+
+button.suggested-action {
+  background: linear-gradient(135deg, @afri_accent, @afri_violet);
+  color: #050B16;
+  font-weight: 600;
+}

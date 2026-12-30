@@ -1,0 +1,7 @@
+PRETTY_NAME="AFRI OS 0.1 (Debian-based)"
+NAME="AFRI OS"
+VERSION_ID="0.1"
+VERSION="0.1 (AfriOS)"
+ID=afrios
+ID_LIKE=debian
+HOME_URL="https://AfriOS.org"

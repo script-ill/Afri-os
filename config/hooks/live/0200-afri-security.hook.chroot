@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+systemctl enable nftables.service 2>/dev/null || true
+systemctl enable apparmor.service 2>/dev/null || true
+systemctl enable unattended-upgrades.service 2>/dev/null || true
+systemctl disable bluetooth.service 2>/dev/null || true

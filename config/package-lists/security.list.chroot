@@ -1,0 +1,6 @@
+apparmor
+apparmor-profiles
+apparmor-utils
+nftables
+unattended-upgrades
+ca-certificates

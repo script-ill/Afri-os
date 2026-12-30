@@ -1,0 +1,16 @@
+# Live-build artifacts
+build/
+cache/
+chroot/
+binary/
+*.iso
+*.img
+*.log
+SHA256SUMS
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/

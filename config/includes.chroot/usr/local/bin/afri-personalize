@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MODE="${1:-dark}"
+FONT_NAME="${2:-Inter 10}"
+
+case "$MODE" in
+  dark)
+    gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+    ;;
+  light)
+    gsettings set org.gnome.desktop.interface color-scheme 'default'
+    ;;
+  *)
+    echo "Usage: afri-personalize [dark|light] [font]" >&2
+    exit 2
+    ;;
+esac
+
+gsettings set org.gnome.desktop.interface font-name "$FONT_NAME"
+gsettings set org.gnome.desktop.interface enable-animations true
