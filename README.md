@@ -32,7 +32,6 @@ AFRI OS is built around a cohesive visual identity—**deep African midnight blu
 
 ## Screenshots & Visual Identity
 
-Add real VM captures under `docs/screenshots/` once your QEMU/KVM boots are verified (avoid marketing mockups or unverified screenshots):
 
 | Preview | Slot | Planned Capture Source |
 | :--- | :--- | :--- |
