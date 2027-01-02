@@ -2,7 +2,7 @@
 
 # AFRI OS 0.1
 
-align="center">   <img src="branding/logo/afri-logo.svg" alt="Afro Logo" width="180"> </p>
+<p align="center">   <img src="branding/logo/afri-logo.svg" alt="Afro Logo" width="180"> </p>
 
 **An independent Debian-based GNOME operating system engineered for clarity, security, and practical hardware efficiency.**
 
