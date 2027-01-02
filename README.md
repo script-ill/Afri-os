@@ -2,6 +2,8 @@
 
 # AFRI OS 0.1
 
+align="center">   <img src="internal/web/asset/xor-logo.png" alt="XOR Logo" width="180"> </p>
+
 **An independent Debian-based GNOME operating system engineered for clarity, security, and practical hardware efficiency.**
 
 [![Base](https://img.shields.io/badge/base-Debian%20live--build-071124?style=for-the-badge&logo=debian&logoColor=00E5FF)](docs/ARCHITECTURE.md)
